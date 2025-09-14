@@ -1,0 +1,2 @@
+selenium==5.8.0
+pandas==2.1.1
